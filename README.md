@@ -1,1 +1,1 @@
-# qazaq-history
+akt-sessia
